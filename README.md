@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Ram  👋
 
-<!--
-**ramprasathk17/ramprasathk17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 DevOps / Cloud Engineer  
+☸️ Kubernetes | ArgoCD | Prometheus | Thanos | Terraform  
+📊 Observability & SRE Enthusiast  
 
-Here are some ideas to get you started:
+## 🔥 Currently Working On
+- Prometheus Rule Debugging
+- Thanos Alert RCA
+- GitOps with ArgoCD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 2026 Goal
+Consistent daily contributions & production-level DevOps projects.
